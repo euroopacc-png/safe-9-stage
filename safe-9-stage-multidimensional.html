@@ -93,7 +93,7 @@ const DIMS={
  Year:{rows:[
   ['2019 · Agile-at-scale',-26,-24],['2021 · Remote SAFe',-18,-16],['2023 · GenAI pilots',-6,-4],['2024 · Assisted coaching',4,5],['2025 · AI-native skills',11,12],['2026 · Live 9-stage run',16,17]]},
  Project:{rows:[
-  ['Shell · Large Solution',2,-2],['Tesco · Retail ARTs',-3,4],['Emirates · Aviation',4,3],['Etihad · Aviation',0,1],['Qatar Airways',3,5],['NASA · Scrum teams',-8,9],['Xerox · Delivery',-10,-6]]},
+  ['Etisalat · Large Solution + Portfolio',6,5],['Shell · Large Solution',2,-2],['Tesco · Retail ARTs',-3,4],['Emirates · Aviation',4,3],['Etihad · Aviation',0,1],['Qatar Airways',3,5],['NASA · Scrum teams',-8,9],['Xerox · Delivery',-10,-6]]},
  Tool:{rows:[
   ['Claude (pipeline)',14,12],['Jira / Azure DevOps',-4,-9],['Miro / Mural',-6,3],['Confluence / Notion',-9,-5],['Excel / Power BI',-3,-12],['Aha! (roadmaps)',1,-2]]},
  Recommendation:{rows:[
@@ -111,7 +111,7 @@ function heat(v){const a=((v-18)/80*0.75+0.12).toFixed(2);return `background:col
 function kpis(){
  const d=avg(DB),m=avg(MB);
  document.getElementById('kpis').innerHTML=
- [[d+'%','avg delivery improvement across 9 stages'],[m+'%','avg coach mindset shift'],['457%','headline ROI in your materials'],['19 / 4','ARTs across SRTs referenced'],['9','stages, persona to Portfolio']]
+ [[d+'%','avg delivery improvement across 9 stages'],[m+'%','avg coach mindset shift'],['457%','headline ROI in your materials'],['19 / 4 / 2','ARTs, Solution Trains and Portfolios (Etisalat)'],['9','stages, persona to Portfolio']]
  .map(k=>`<div class="k"><b>${k[0]}</b><span>${k[1]}</span></div>`).join('');
 }
 function btns(id,items,cur,fn){
